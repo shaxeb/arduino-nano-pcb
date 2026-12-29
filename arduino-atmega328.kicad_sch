@@ -1419,6 +1419,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 71.12) (xy 88.9 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6b96974-6ce3-409c-b076-1ee5f0603051")
+	)
+	(wire
+		(pts
 			(xy 104.14 63.5) (xy 104.14 59.69)
 		)
 		(stroke
@@ -1459,16 +1469,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 71.12) (xy 68.58 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef699782-49cd-47c3-a714-d60cb50482b7")
-	)
-	(wire
-		(pts
 			(xy 106.68 43.18) (xy 93.98 43.18)
 		)
 		(stroke
@@ -1486,6 +1486,16 @@
 			(type default)
 		)
 		(uuid "f866080d-f972-4e1a-9f3a-8e22f8433f14")
+	)
+	(label "AREF"
+		(at 83.82 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9a41f22-3578-400d-b8f8-56c81683a65d")
 	)
 	(symbol
 		(lib_id "power:GND")
