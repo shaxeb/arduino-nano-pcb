@@ -1062,7 +1062,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Small"
+		(property "Value" "100n"
 			(at 115.57 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
