@@ -1144,7 +1144,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Small"
+		(property "Value" "1u"
 			(at 87.63 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
