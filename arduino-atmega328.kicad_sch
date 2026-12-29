@@ -1123,7 +1123,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 85.09 43.18 0)
+		(at 80.01 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1134,7 +1134,7 @@
 		(fields_autoplaced yes)
 		(uuid "94c90d4d-9e74-43df-94be-9c9672c8d7e9")
 		(property "Reference" "C1"
-			(at 87.63 41.9099 0)
+			(at 82.55 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1145,7 +1145,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 87.63 44.4499 0)
+			(at 82.55 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1156,7 +1156,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 43.18 0)
+			(at 80.01 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1167,7 +1167,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 43.18 0)
+			(at 80.01 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1178,7 +1178,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 85.09 53.34 0)
+			(at 80.01 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1381,7 +1381,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 99.06 43.18 0)
+		(at 93.98 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1392,7 +1392,7 @@
 		(fields_autoplaced yes)
 		(uuid "b995fa47-2e42-4185-9b19-120b6f98fcdb")
 		(property "Reference" "C2"
-			(at 101.6 41.9099 0)
+			(at 96.52 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1403,7 +1403,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 101.6 44.4499 0)
+			(at 96.52 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1414,7 +1414,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 43.18 0)
+			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1425,7 +1425,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 43.18 0)
+			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1436,7 +1436,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 99.06 53.34 0)
+			(at 93.98 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1463,7 +1463,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 129.54 50.8 0)
+		(at 62.23 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1474,7 +1474,7 @@
 		(fields_autoplaced yes)
 		(uuid "c6d852fa-ed7e-4dcf-a187-bd4b036af29f")
 		(property "Reference" "C4"
-			(at 132.08 48.9838 0)
+			(at 64.77 48.9838 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1485,7 +1485,7 @@
 			)
 		)
 		(property "Value" "4u7_16V"
-			(at 132.08 51.5238 0)
+			(at 64.77 51.5238 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1496,7 +1496,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 50.8 0)
+			(at 62.23 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1507,7 +1507,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 50.8 0)
+			(at 62.23 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1518,7 +1518,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
-			(at 129.54 50.8 0)
+			(at 62.23 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
