@@ -2441,7 +2441,7 @@
 		)
 		(uuid "f866080d-f972-4e1a-9f3a-8e22f8433f14")
 	)
-	(label "D0{slash}RX"
+	(label "D1{slash}TX"
 		(at 119.38 116.84 0)
 		(effects
 			(font
