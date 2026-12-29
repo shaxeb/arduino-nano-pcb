@@ -2461,6 +2461,16 @@
 		)
 		(uuid "4546f7fd-3fc8-48bb-8786-fdd5fe548a46")
 	)
+	(label "D2"
+		(at 119.38 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4dd3b62d-8210-42a5-9c17-8c2ee376eab1")
+	)
 	(label "RESET"
 		(at 120.65 109.22 0)
 		(effects
