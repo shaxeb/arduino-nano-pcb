@@ -1662,6 +1662,26 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 91.44) (xy 130.81 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04c2b968-17c1-4941-9f45-2612e8dd1503")
+	)
+	(wire
+		(pts
+			(xy 130.81 93.98) (xy 139.7 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "089e8841-4d4a-443a-a168-6c50907cbac3")
+	)
+	(wire
+		(pts
 			(xy 80.01 43.18) (xy 62.23 43.18)
 		)
 		(stroke
@@ -1702,6 +1722,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 88.9) (xy 119.38 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4222d29d-ae80-4816-934e-617dfc9b83c5")
+	)
+	(wire
+		(pts
 			(xy 93.98 53.34) (xy 93.98 57.15)
 		)
 		(stroke
@@ -1732,6 +1762,26 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 91.44) (xy 130.81 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5160f386-0490-48d2-843d-85a5e9600dc9")
+	)
+	(wire
+		(pts
+			(xy 119.38 86.36) (xy 130.81 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "520dc33b-2be5-46e1-91f0-fb2b2804954c")
+	)
+	(wire
+		(pts
 			(xy 106.68 59.69) (xy 106.68 63.5)
 		)
 		(stroke
@@ -1749,6 +1799,26 @@
 			(type default)
 		)
 		(uuid "59d27565-7b54-4e60-a621-218aaa809931")
+	)
+	(wire
+		(pts
+			(xy 130.81 88.9) (xy 139.7 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7265be01-bda2-46fe-815a-f908f484c9c2")
+	)
+	(wire
+		(pts
+			(xy 130.81 86.36) (xy 130.81 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75dc379d-d587-49e8-ac39-302e81c9999c")
 	)
 	(wire
 		(pts
@@ -2338,7 +2408,7 @@
 	)
 	(symbol
 		(lib_id "Device:Resonator_Small")
-		(at 135.89 82.55 90)
+		(at 142.24 91.44 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2349,7 +2419,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa4ba575-18cd-4c9a-9d2f-90000b26ef43")
 		(property "Reference" "Y1"
-			(at 136.8933 73.66 90)
+			(at 143.2433 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2359,7 +2429,7 @@
 			)
 		)
 		(property "Value" "16MHz"
-			(at 136.8933 76.2 90)
+			(at 143.2433 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2369,7 +2439,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 83.185 0)
+			(at 142.24 92.075 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2380,7 +2450,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 83.185 0)
+			(at 142.24 92.075 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2391,7 +2461,7 @@
 			)
 		)
 		(property "Description" "Three pin ceramic resonator, small symbol"
-			(at 135.89 82.55 0)
+			(at 142.24 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
