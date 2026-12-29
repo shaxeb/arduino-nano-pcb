@@ -2097,7 +2097,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 105.41) (xy 140.97 110.49)
+			(xy 143.51 109.22) (xy 143.51 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2124,6 +2124,16 @@
 			(type default)
 		)
 		(uuid "7265be01-bda2-46fe-815a-f908f484c9c2")
+	)
+	(wire
+		(pts
+			(xy 143.51 119.38) (xy 143.51 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75810b0a-8b43-4f24-b9f7-99fe46cf4b78")
 	)
 	(wire
 		(pts
@@ -2224,6 +2234,16 @@
 			(type default)
 		)
 		(uuid "e806bb46-b5e6-4577-9b0a-0198bc1ffe88")
+	)
+	(wire
+		(pts
+			(xy 143.51 123.19) (xy 160.02 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaaad74e-9b86-4e42-a173-256a6ce330d5")
 	)
 	(wire
 		(pts
@@ -2743,7 +2763,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 140.97 105.41 0)
+		(at 143.51 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2754,7 +2774,7 @@
 		(fields_autoplaced yes)
 		(uuid "982fb9dd-a335-45d4-ac0d-b4f7134ab31f")
 		(property "Reference" "#PWR07"
-			(at 140.97 109.22 0)
+			(at 143.51 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2765,7 +2785,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 140.97 100.33 0)
+			(at 143.51 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2775,7 +2795,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 105.41 0)
+			(at 143.51 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2786,7 +2806,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 105.41 0)
+			(at 143.51 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2797,7 +2817,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 140.97 105.41 0)
+			(at 143.51 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3240,7 +3260,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 163.83 115.57 0)
+		(at 165.1 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3251,7 +3271,7 @@
 		(fields_autoplaced yes)
 		(uuid "c268c3e8-8103-42cc-8cf6-9ab020efb407")
 		(property "Reference" "SW1"
-			(at 163.83 107.95 0)
+			(at 165.1 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3261,7 +3281,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 163.83 110.49 0)
+			(at 165.1 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3271,7 +3291,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 110.49 0)
+			(at 165.1 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3282,7 +3302,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 110.49 0)
+			(at 165.1 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3293,7 +3313,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 163.83 115.57 0)
+			(at 165.1 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3402,7 +3422,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 140.97 113.03 0)
+		(at 143.51 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3413,7 +3433,7 @@
 		(fields_autoplaced yes)
 		(uuid "cf31c540-12ee-4957-a7fc-0ff0a13823d5")
 		(property "Reference" "R1"
-			(at 143.51 111.7599 0)
+			(at 146.05 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3424,7 +3444,7 @@
 			)
 		)
 		(property "Value" "R_Small"
-			(at 143.51 114.2999 0)
+			(at 146.05 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3435,7 +3455,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 113.03 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3446,7 +3466,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 113.03 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3457,7 +3477,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 140.97 113.03 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
