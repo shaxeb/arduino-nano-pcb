@@ -2358,7 +2358,7 @@
 				)
 			)
 		)
-		(property "Value" "Resonator_Small"
+		(property "Value" "16MHz"
 			(at 136.8933 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
