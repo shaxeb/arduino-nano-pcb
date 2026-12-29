@@ -2043,7 +2043,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 123.19) (xy 172.72 123.19)
+			(xy 166.37 123.19) (xy 168.91 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2203,7 +2203,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 123.19) (xy 143.51 123.19)
+			(xy 135.89 123.19) (xy 156.21 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2243,7 +2243,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 123.19) (xy 172.72 125.73)
+			(xy 168.91 123.19) (xy 168.91 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2290,16 +2290,6 @@
 			(type default)
 		)
 		(uuid "e806bb46-b5e6-4577-9b0a-0198bc1ffe88")
-	)
-	(wire
-		(pts
-			(xy 143.51 123.19) (xy 160.02 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eaaad74e-9b86-4e42-a173-256a6ce330d5")
 	)
 	(wire
 		(pts
@@ -2737,7 +2727,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 172.72 125.73 0)
+		(at 168.91 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2748,7 +2738,7 @@
 		(fields_autoplaced yes)
 		(uuid "7dfd175f-f71b-4e0a-b37a-79cfdae2d30c")
 		(property "Reference" "#PWR08"
-			(at 172.72 132.08 0)
+			(at 168.91 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2759,7 +2749,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 172.72 130.81 0)
+			(at 168.91 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2769,7 +2759,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 125.73 0)
+			(at 168.91 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2780,7 +2770,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 125.73 0)
+			(at 168.91 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2791,7 +2781,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 172.72 125.73 0)
+			(at 168.91 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3394,7 +3384,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 165.1 123.19 0)
+		(at 161.29 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3405,7 +3395,7 @@
 		(fields_autoplaced yes)
 		(uuid "c268c3e8-8103-42cc-8cf6-9ab020efb407")
 		(property "Reference" "SW1"
-			(at 165.1 115.57 0)
+			(at 161.29 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3415,7 +3405,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 165.1 118.11 0)
+			(at 161.29 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3425,7 +3415,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 118.11 0)
+			(at 161.29 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3436,7 +3426,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 118.11 0)
+			(at 161.29 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3447,7 +3437,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 165.1 123.19 0)
+			(at 161.29 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
