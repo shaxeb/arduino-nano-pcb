@@ -1429,6 +1429,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 71.12) (xy 68.58 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e806bb46-b5e6-4577-9b0a-0198bc1ffe88")
+	)
+	(wire
+		(pts
 			(xy 80.01 43.18) (xy 80.01 48.26)
 		)
 		(stroke
@@ -1436,6 +1446,16 @@
 			(type default)
 		)
 		(uuid "ed2fd8fd-d40c-47bc-ad9d-e7f670ac4996")
+	)
+	(wire
+		(pts
+			(xy 88.9 71.12) (xy 68.58 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef699782-49cd-47c3-a714-d60cb50482b7")
 	)
 	(wire
 		(pts
@@ -1693,7 +1713,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 119.38 49.53 0)
+		(at 68.58 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1704,7 +1724,7 @@
 		(fields_autoplaced yes)
 		(uuid "722e0702-e053-4b29-9633-2436c7d2bdd4")
 		(property "Reference" "C3"
-			(at 121.92 48.2599 0)
+			(at 71.12 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1715,7 +1735,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 121.92 50.7999 0)
+			(at 71.12 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1726,7 +1746,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 49.53 0)
+			(at 68.58 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1737,7 +1757,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 49.53 0)
+			(at 68.58 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1748,7 +1768,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 119.38 59.69 0)
+			(at 68.58 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
