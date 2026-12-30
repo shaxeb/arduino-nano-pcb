@@ -2651,6 +2651,16 @@
 		)
 		(uuid "e9a41f22-3578-400d-b8f8-56c81683a65d")
 	)
+	(label "A1"
+		(at 119.38 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "faedcc2f-ab95-4f39-9b68-f1d2770ce13d")
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 80.01 57.15 0)
