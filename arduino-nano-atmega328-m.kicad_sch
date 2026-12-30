@@ -2631,6 +2631,16 @@
 		)
 		(uuid "283000c9-7f9f-43eb-b636-f60db5b16dd5")
 	)
+	(label "D8"
+		(at 119.38 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "32e681ac-21fb-4e09-a296-fae1d4605ce7")
+	)
 	(label "D0{slash}RX"
 		(at 119.38 114.3 0)
 		(effects
