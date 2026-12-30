@@ -2521,7 +2521,7 @@
 		)
 		(uuid "fbc2b0d8-bcff-47f2-91b9-57d39d68110c")
 	)
-	(label "A8"
+	(label "A7"
 		(at 86.36 78.74 0)
 		(effects
 			(font
