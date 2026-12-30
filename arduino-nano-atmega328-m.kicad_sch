@@ -3683,7 +3683,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 153.67 83.82 0)
+		(at 160.02 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3694,7 +3694,7 @@
 		(fields_autoplaced yes)
 		(uuid "642f43ba-9d41-4ce9-b2d5-66c34f438f41")
 		(property "Reference" "C5"
-			(at 156.21 82.5499 0)
+			(at 162.56 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3705,7 +3705,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 156.21 85.0899 0)
+			(at 162.56 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3716,7 +3716,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 83.82 0)
+			(at 160.02 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3727,7 +3727,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 83.82 0)
+			(at 160.02 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3738,7 +3738,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 153.67 93.98 0)
+			(at 160.02 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3765,7 +3765,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 200.2764 84.8882 0)
+		(at 195.58 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3776,7 +3776,7 @@
 		(fields_autoplaced yes)
 		(uuid "702c7cf2-8874-4cf4-a594-e249384ffba1")
 		(property "Reference" "C6"
-			(at 202.8164 83.6181 0)
+			(at 198.12 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3787,7 +3787,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 202.8164 86.1581 0)
+			(at 198.12 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3798,7 +3798,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.2764 84.8882 0)
+			(at 195.58 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3809,7 +3809,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.2764 84.8882 0)
+			(at 195.58 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3820,7 +3820,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 200.2764 95.0482 0)
+			(at 195.58 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5077,7 +5077,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:LM1117MP-5.0")
-		(at 177.8 81.28 0)
+		(at 177.8 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5088,7 +5088,7 @@
 		(fields_autoplaced yes)
 		(uuid "d38f970b-3c64-4566-88c3-ddd0657224d2")
 		(property "Reference" "U2"
-			(at 177.8 74.93 0)
+			(at 177.8 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5098,7 +5098,7 @@
 			)
 		)
 		(property "Value" "LM1117MP-5.0"
-			(at 177.8 77.47 0)
+			(at 177.8 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5108,7 +5108,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 177.8 81.28 0)
+			(at 177.8 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5119,7 +5119,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm1117.pdf"
-			(at 177.8 81.28 0)
+			(at 177.8 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5130,7 +5130,7 @@
 			)
 		)
 		(property "Description" "800mA Low-Dropout Linear Regulator, 5.0V fixed output, SOT-223"
-			(at 177.8 81.28 0)
+			(at 177.8 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
