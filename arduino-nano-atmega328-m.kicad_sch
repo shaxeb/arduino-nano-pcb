@@ -6026,7 +6026,7 @@
 		(dnp no)
 		(uuid "249e2711-ef90-412c-9ce7-835f8f3fe9d0")
 		(property "Reference" "D4"
-			(at 268.224 64.008 90)
+			(at 267.462 64.008 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6036,7 +6036,7 @@
 			)
 		)
 		(property "Value" "Red"
-			(at 268.478 60.96 90)
+			(at 267.208 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
