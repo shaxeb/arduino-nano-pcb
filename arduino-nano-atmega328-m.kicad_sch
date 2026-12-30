@@ -2581,6 +2581,16 @@
 		)
 		(uuid "fcff716a-28fd-4834-b684-986a37287d9f")
 	)
+	(label "D8"
+		(at 119.38 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0a158b8e-b12d-4c70-9924-93383eb11fef")
+	)
 	(label "A7"
 		(at 86.36 78.74 0)
 		(effects
@@ -2700,6 +2710,16 @@
 			(justify left bottom)
 		)
 		(uuid "8b0a9f63-3445-4074-aa3d-71179994df74")
+	)
+	(label "D8"
+		(at 119.38 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c344f31-3223-4983-9be4-bd51cfc9cd1d")
 	)
 	(label "A4"
 		(at 119.38 104.14 0)
