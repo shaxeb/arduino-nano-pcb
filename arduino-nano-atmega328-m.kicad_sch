@@ -4031,6 +4031,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 71.12) (xy 261.62 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08f264f7-0b6b-4621-9fd9-a517d0c3b629")
+	)
+	(wire
+		(pts
 			(xy 41.91 31.75) (xy 24.13 31.75)
 		)
 		(stroke
@@ -4088,6 +4098,16 @@
 			(type default)
 		)
 		(uuid "132ffba4-85ad-4a2e-9139-bcf856d16e5d")
+	)
+	(wire
+		(pts
+			(xy 271.78 73.66) (xy 271.78 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1433e140-94a6-442b-9e48-6d024a1c2ebf")
 	)
 	(wire
 		(pts
@@ -4311,6 +4331,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 71.12) (xy 261.62 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a882a20-df94-4d54-ac20-1d3736ab77ec")
+	)
+	(wire
+		(pts
 			(xy 227.33 88.9) (xy 227.33 92.71)
 		)
 		(stroke
@@ -4438,6 +4468,16 @@
 			(type default)
 		)
 		(uuid "5e87afae-c051-46e5-90ba-b68302126fac")
+	)
+	(wire
+		(pts
+			(xy 242.57 73.66) (xy 271.78 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "616425ef-bfd8-4805-b9f5-f9fb87cb1cc0")
 	)
 	(wire
 		(pts
@@ -6167,7 +6207,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 271.78 69.85 180)
+		(at 271.78 67.31 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6177,7 +6217,7 @@
 		(dnp no)
 		(uuid "2e3c7702-0f74-41e3-983d-76c757ce6ad7")
 		(property "Reference" "R7"
-			(at 269.748 69.85 90)
+			(at 269.748 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6187,7 +6227,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 274.574 69.85 90)
+			(at 274.574 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6197,7 +6237,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.78 69.85 0)
+			(at 271.78 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6208,7 +6248,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 69.85 0)
+			(at 271.78 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6219,7 +6259,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 271.78 69.85 0)
+			(at 271.78 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7528,7 +7568,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 261.62 69.85 180)
+		(at 261.62 67.31 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7538,7 +7578,7 @@
 		(dnp no)
 		(uuid "7db1599a-1acd-4b3a-8bd2-72a87eaf7035")
 		(property "Reference" "R6"
-			(at 259.588 69.85 90)
+			(at 259.588 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7548,7 +7588,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 264.414 69.85 90)
+			(at 264.414 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7558,7 +7598,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 261.62 69.85 0)
+			(at 261.62 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7569,7 +7609,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 69.85 0)
+			(at 261.62 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7580,7 +7620,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 261.62 69.85 0)
+			(at 261.62 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
