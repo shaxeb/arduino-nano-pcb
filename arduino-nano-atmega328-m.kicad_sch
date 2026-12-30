@@ -4207,7 +4207,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Small"
+		(property "Value" "Diode"
 			(at 189.23 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
