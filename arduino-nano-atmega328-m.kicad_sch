@@ -4210,7 +4210,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 66.04) (xy 200.66 66.04)
+			(xy 273.05 50.8) (xy 266.7 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4930,7 +4930,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 66.04) (xy 209.55 66.04)
+			(xy 261.62 50.8) (xy 257.81 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5149,12 +5149,12 @@
 		(uuid "4546f7fd-3fc8-48bb-8786-fdd5fe548a46")
 	)
 	(label "RESET"
-		(at 195.58 66.04 0)
+		(at 271.78 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "4918cc40-972d-4059-aa65-623e595fc5d6")
 	)
@@ -5526,7 +5526,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 203.2 66.04 90)
+		(at 264.16 50.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5536,7 +5536,7 @@
 		(dnp no)
 		(uuid "0c1815b7-6023-4b6a-81c9-36df8cfae3bf")
 		(property "Reference" "C8"
-			(at 203.2 62.23 90)
+			(at 264.16 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5546,7 +5546,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 203.2 70.104 90)
+			(at 264.16 46.736 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5556,7 +5556,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 66.04 0)
+			(at 264.16 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5567,7 +5567,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 66.04 0)
+			(at 264.16 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5578,7 +5578,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 213.36 66.04 0)
+			(at 254 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
