@@ -2156,12 +2156,13 @@
 		)
 		(uuid "64abd79e-dadb-462a-8ff8-9cc87f480568")
 	)
-	(text "Microcontroller"
+	(text "ATMEGA Microcontroller"
 		(exclude_from_sim no)
-		(at 26.416 22.352 0)
+		(at 103.124 34.036 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(face "KiCad Font")
+				(size 2.54 2.54)
 			)
 		)
 		(uuid "5331f464-00fb-4b21-b53b-b08b6681bac9")
