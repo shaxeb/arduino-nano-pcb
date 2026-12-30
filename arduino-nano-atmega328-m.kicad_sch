@@ -4077,6 +4077,12 @@
 		(uuid "3e613b20-aecd-4a42-a6a6-d0858b6a6f51")
 	)
 	(junction
+		(at 184.15 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "41ed1587-2d83-46da-a73b-174ab3418524")
+	)
+	(junction
 		(at 68.58 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4117,6 +4123,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba28dfa2-b3fc-4f59-87d6-174d014573f0")
+	)
+	(junction
+		(at 191.77 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd07a945-fe37-45bf-8344-1fe3d90685be")
 	)
 	(junction
 		(at 26.67 163.83)
@@ -4366,7 +4378,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 55.88) (xy 201.93 55.88)
+			(xy 177.8 55.88) (xy 191.77 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4403,6 +4415,16 @@
 			(type default)
 		)
 		(uuid "3cb3f608-a15c-4c47-8f19-8261f5bd63b9")
+	)
+	(wire
+		(pts
+			(xy 191.77 55.88) (xy 191.77 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eeb2ad3-731c-45e8-ba98-5017a4bdc62b")
 	)
 	(wire
 		(pts
@@ -4636,7 +4658,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 53.34) (xy 201.93 53.34)
+			(xy 177.8 53.34) (xy 184.15 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4773,6 +4795,16 @@
 			(type default)
 		)
 		(uuid "79be30ae-7dbd-4b4e-97bd-6faa4d4a2501")
+	)
+	(wire
+		(pts
+			(xy 184.15 53.34) (xy 201.93 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7be71ed3-3421-4fce-ba1d-6d4d65766eee")
 	)
 	(wire
 		(pts
@@ -5126,6 +5158,16 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 55.88) (xy 201.93 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c14bd119-d36f-49ff-8dc8-e47a05cc750f")
+	)
+	(wire
+		(pts
 			(xy 81.28 110.49) (xy 86.36 110.49)
 		)
 		(stroke
@@ -5283,6 +5325,16 @@
 			(type default)
 		)
 		(uuid "e1bdc8e6-90bb-430d-93ee-10c30c4df743")
+	)
+	(wire
+		(pts
+			(xy 184.15 53.34) (xy 184.15 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5b451a3-0411-4acf-9e20-7f766413fc95")
 	)
 	(wire
 		(pts
@@ -10114,7 +10166,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint_Small"
+		(property "Value" ""
 			(at 185.42 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
