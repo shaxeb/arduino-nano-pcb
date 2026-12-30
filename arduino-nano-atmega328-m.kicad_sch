@@ -3948,6 +3948,12 @@
 		(uuid "3d35708d-da4e-4068-981e-5d269da0d20f")
 	)
 	(junction
+		(at 171.45 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e613b20-aecd-4a42-a6a6-d0858b6a6f51")
+	)
+	(junction
 		(at 68.58 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3997,7 +4003,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 86.36) (xy 166.37 86.36)
+			(xy 176.53 86.36) (xy 171.45 86.36)
 		)
 		(stroke
 			(width 0)
@@ -4204,6 +4210,16 @@
 			(type default)
 		)
 		(uuid "1fdcbaab-7f98-41de-8d37-db8865394bd0")
+	)
+	(wire
+		(pts
+			(xy 171.45 85.09) (xy 171.45 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b7701ba-a662-4543-ad60-e354ca674e2e")
 	)
 	(wire
 		(pts
@@ -4554,6 +4570,16 @@
 			(type default)
 		)
 		(uuid "7265be01-bda2-46fe-815a-f908f484c9c2")
+	)
+	(wire
+		(pts
+			(xy 171.45 86.36) (xy 166.37 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73995127-1fa9-4b84-a3c9-03012023c0bb")
 	)
 	(wire
 		(pts
@@ -6861,7 +6887,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 172.72 85.09 0)
+		(at 171.45 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6872,7 +6898,7 @@
 		(fields_autoplaced yes)
 		(uuid "4f7e86e8-1a88-49bd-9c54-adbf25f6866a")
 		(property "Reference" "#PWR026"
-			(at 172.72 88.9 0)
+			(at 171.45 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6883,7 +6909,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 172.72 80.01 0)
+			(at 171.45 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6893,7 +6919,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 85.09 0)
+			(at 171.45 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6904,7 +6930,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 85.09 0)
+			(at 171.45 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6915,7 +6941,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 172.72 85.09 0)
+			(at 171.45 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
