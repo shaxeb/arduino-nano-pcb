@@ -2711,6 +2711,16 @@
 		)
 		(uuid "8250a64a-c0f4-4da8-a56f-8589e97606ac")
 	)
+	(label "D8"
+		(at 119.38 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89c5ba4a-eb07-4310-95ae-92237b300c2f")
+	)
 	(label "D6"
 		(at 119.38 129.54 0)
 		(effects
@@ -2751,6 +2761,16 @@
 		)
 		(uuid "93d215cc-26a1-4295-b53c-4b3f63fe1aef")
 	)
+	(label "D8"
+		(at 119.38 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a0faf758-4dd4-4492-be4f-f0d45b14bb74")
+	)
 	(label "A3"
 		(at 119.38 101.6 0)
 		(effects
@@ -2790,6 +2810,16 @@
 			(justify left bottom)
 		)
 		(uuid "e4ba3de0-a72c-4146-98f6-ea66879f8b8c")
+	)
+	(label "D8"
+		(at 119.38 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e6c61526-2f1a-487c-b9a9-dd3f68f40818")
 	)
 	(label "AREF"
 		(at 83.82 71.12 0)
