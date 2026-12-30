@@ -2023,6 +2023,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 97.79) (xy 121.92 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16b5df9b-d5d4-4389-be8a-0300399ea5a2")
+	)
+	(wire
+		(pts
 			(xy 119.38 104.14) (xy 125.73 104.14)
 		)
 		(stroke
@@ -2333,7 +2343,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 93.98) (xy 125.73 93.98)
+			(xy 120.65 97.79) (xy 121.92 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2360,6 +2370,26 @@
 			(type default)
 		)
 		(uuid "a84c7688-1187-488e-a0ca-fc3224eca6c7")
+	)
+	(wire
+		(pts
+			(xy 120.65 97.79) (xy 119.38 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8ea244e-1199-4bcc-9f49-dae19aeb179a")
+	)
+	(wire
+		(pts
+			(xy 121.92 93.98) (xy 125.73 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab8b78be-c2f6-4831-a50c-9bf047ef8538")
 	)
 	(wire
 		(pts
@@ -2612,7 +2642,7 @@
 		(uuid "8b0a9f63-3445-4074-aa3d-71179994df74")
 	)
 	(label "A0"
-		(at 119.38 93.98 0)
+		(at 120.65 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
