@@ -3923,7 +3923,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED_Small")
-		(at 217.17 81.28 180)
+		(at 217.17 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3933,7 +3933,7 @@
 		(dnp no)
 		(uuid "4b17c3a0-99d9-49f8-82c1-8ea5560e6012")
 		(property "Reference" "D2"
-			(at 217.17 78.232 0)
+			(at 220.218 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3943,7 +3943,7 @@
 			)
 		)
 		(property "Value" "Yellow"
-			(at 217.17 85.344 0)
+			(at 213.106 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
