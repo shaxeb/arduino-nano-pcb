@@ -3943,7 +3943,7 @@
 			)
 		)
 		(property "Value" "Green"
-			(at 213.106 77.47 90)
+			(at 221.234 76.454 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5959,7 +5959,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 204.47 71.12 90)
+		(at 208.28 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5969,7 +5969,7 @@
 		(dnp no)
 		(uuid "f95e6040-8e22-4ee3-bba3-c83728576b18")
 		(property "Reference" "R5"
-			(at 204.47 68.58 90)
+			(at 208.28 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5979,7 +5979,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 204.47 73.914 90)
+			(at 208.28 73.914 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5989,7 +5989,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.47 71.12 0)
+			(at 208.28 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6000,7 +6000,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 71.12 0)
+			(at 208.28 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6011,7 +6011,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 204.47 71.12 0)
+			(at 208.28 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
