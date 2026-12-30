@@ -2777,6 +2777,18 @@
 		)
 		(uuid "64abd79e-dadb-462a-8ff8-9cc87f480568")
 	)
+	(rectangle
+		(start 12.7 138.43)
+		(end 140.97 189.23)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "69a00ef1-46ed-493b-9565-133857e7d442")
+	)
 	(text "ATMEGA Microcontroller"
 		(exclude_from_sim no)
 		(at 103.124 34.036 0)
