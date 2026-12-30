@@ -2731,7 +2731,7 @@
 		)
 		(uuid "8250a64a-c0f4-4da8-a56f-8589e97606ac")
 	)
-	(label "D8"
+	(label "D13{slash}SCLK"
 		(at 119.38 83.82 0)
 		(effects
 			(font
