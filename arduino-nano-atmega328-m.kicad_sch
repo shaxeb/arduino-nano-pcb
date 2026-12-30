@@ -2811,7 +2811,7 @@
 		)
 		(uuid "e4ba3de0-a72c-4146-98f6-ea66879f8b8c")
 	)
-	(label "D8"
+	(label "D12"
 		(at 119.38 81.28 0)
 		(effects
 			(font
