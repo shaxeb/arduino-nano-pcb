@@ -4142,10 +4142,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b7ea728b-4eb1-42ab-bf14-ea1715df4b97")
 		(property "Reference" "D1"
-			(at 161.2265 67.31 0)
+			(at 161.29 70.612 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4155,7 +4154,7 @@
 			)
 		)
 		(property "Value" "LED_Small"
-			(at 161.2265 69.85 0)
+			(at 161.29 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
