@@ -3916,7 +3916,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 144.78 127 0)
+		(at 144.78 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3927,7 +3927,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd482669-4e6f-4e16-b540-2a78a27df1f0")
 		(property "Reference" "R2"
-			(at 147.32 125.7299 0)
+			(at 147.32 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3938,7 +3938,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 147.32 128.2699 0)
+			(at 147.32 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3949,7 +3949,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 127 0)
+			(at 144.78 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3960,7 +3960,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 127 0)
+			(at 144.78 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3971,7 +3971,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 144.78 127 0)
+			(at 144.78 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
