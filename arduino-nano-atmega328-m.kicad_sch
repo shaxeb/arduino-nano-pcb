@@ -3984,6 +3984,12 @@
 		(uuid "a0378bee-3415-4f9b-afc9-54b69c6f0e6b")
 	)
 	(junction
+		(at 170.18 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba28dfa2-b3fc-4f59-87d6-174d014573f0")
+	)
+	(junction
 		(at 26.67 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4481,6 +4487,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 95.25) (xy 170.18 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60413f3b-e4ec-4f91-afbb-8402b5cb9883")
+	)
+	(wire
+		(pts
 			(xy 242.57 73.66) (xy 274.32 73.66)
 		)
 		(stroke
@@ -4601,6 +4617,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 95.25) (xy 175.26 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d44ceb8-1928-407c-a77b-d8ed85ed7f32")
+	)
+	(wire
+		(pts
 			(xy 60.96 163.83) (xy 60.96 168.91)
 		)
 		(stroke
@@ -4621,7 +4647,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 95.25) (xy 175.26 95.25)
+			(xy 165.1 95.25) (xy 170.18 95.25)
 		)
 		(stroke
 			(width 0)
@@ -6660,6 +6686,84 @@
 			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 170.18 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "49f6f790-e991-4583-b899-a15013c5c06e")
+		(property "Reference" "#PWR025"
+			(at 170.18 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 170.18 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 170.18 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "effef4a2-b520-48f5-a815-83d58139a195")
+		)
+		(instances
+			(project "arduino-nano-atmega328-m"
+				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
