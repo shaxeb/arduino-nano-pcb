@@ -6109,7 +6109,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3703146c-9c6b-4bb5-90e4-893077fdeff0")
-		(property "Reference" "C9"
+		(property "Reference" "C7"
 			(at 207.01 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6173,7 +6173,7 @@
 		(instances
 			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
-					(reference "C9")
+					(reference "C7")
 					(unit 1)
 				)
 			)
