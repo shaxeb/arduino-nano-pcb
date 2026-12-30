@@ -3916,7 +3916,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 144.78 132.08 0)
+		(at 144.78 132.08 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3927,25 +3927,23 @@
 		(fields_autoplaced yes)
 		(uuid "fd482669-4e6f-4e16-b540-2a78a27df1f0")
 		(property "Reference" "R2"
-			(at 147.32 130.8099 0)
+			(at 144.78 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "1k"
-			(at 147.32 133.3499 0)
+			(at 144.78 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
