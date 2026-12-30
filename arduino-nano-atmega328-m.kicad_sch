@@ -3933,7 +3933,7 @@
 		(dnp no)
 		(uuid "4b17c3a0-99d9-49f8-82c1-8ea5560e6012")
 		(property "Reference" "D2"
-			(at 220.218 77.47 90)
+			(at 220.472 79.502 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
