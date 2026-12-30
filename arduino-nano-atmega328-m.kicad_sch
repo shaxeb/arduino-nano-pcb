@@ -4941,16 +4941,6 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 59.69) (xy 261.62 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3974095-c961-442a-b352-1b7f2b73c09a")
-	)
-	(wire
-		(pts
 			(xy 201.93 38.1) (xy 201.93 45.72)
 		)
 		(stroke
@@ -5018,16 +5008,6 @@
 			(type default)
 		)
 		(uuid "dd4447c9-a07e-472e-9b44-8f2d3290505e")
-	)
-	(wire
-		(pts
-			(xy 264.16 64.77) (xy 261.62 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd5db1c8-04bf-4f4c-b0c2-82d9beec0f22")
 	)
 	(wire
 		(pts
@@ -6036,7 +6016,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED_Small")
-		(at 261.62 62.23 90)
+		(at 264.16 62.23 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6046,7 +6026,7 @@
 		(dnp no)
 		(uuid "249e2711-ef90-412c-9ce7-835f8f3fe9d0")
 		(property "Reference" "D4"
-			(at 267.462 64.262 90)
+			(at 268.224 64.008 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6056,7 +6036,7 @@
 			)
 		)
 		(property "Value" "Red"
-			(at 268.224 61.214 90)
+			(at 268.478 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6066,7 +6046,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 261.62 62.23 90)
+			(at 264.16 62.23 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6077,7 +6057,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 62.23 90)
+			(at 264.16 62.23 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6088,7 +6068,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode, small symbol"
-			(at 261.62 62.23 0)
+			(at 264.16 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6099,7 +6079,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 261.62 62.23 0)
+			(at 264.16 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
