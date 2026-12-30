@@ -7907,7 +7907,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 163.83 88.9 0)
+		(at 163.83 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7918,7 +7918,7 @@
 		(fields_autoplaced yes)
 		(uuid "862f282d-f70c-45b4-9fd4-522f822afe4e")
 		(property "Reference" "C9"
-			(at 166.37 87.0838 0)
+			(at 166.37 85.8138 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7929,7 +7929,7 @@
 			)
 		)
 		(property "Value" "4u7_16V"
-			(at 166.37 89.6238 0)
+			(at 166.37 88.3538 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7940,7 +7940,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 88.9 0)
+			(at 163.83 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7951,7 +7951,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 88.9 0)
+			(at 163.83 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7962,7 +7962,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
-			(at 163.83 88.9 0)
+			(at 163.83 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8970,6 +8970,88 @@
 			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 180.34 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c91e1468-4d1f-4a1b-bab7-93b75b2d9ebd")
+		(property "Reference" "C10"
+			(at 182.88 86.3599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 182.88 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 180.34 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 180.34 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "03961040-3083-4f94-b08b-8090c24bd2bf")
+		)
+		(pin "1"
+			(uuid "28248ba1-a1ba-4303-a8ff-faccb8247f63")
+		)
+		(instances
+			(project "arduino-nano-atmega328-m"
+				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
+					(reference "C10")
 					(unit 1)
 				)
 			)
