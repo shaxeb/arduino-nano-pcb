@@ -3991,6 +3991,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 81.28) (xy 165.1 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03008238-48e2-4bc5-817a-091fa291a4e4")
+	)
+	(wire
+		(pts
 			(xy 81.28 80.01) (xy 92.71 80.01)
 		)
 		(stroke
@@ -4931,6 +4941,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 85.09) (xy 175.26 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc7a0a36-9a6d-4535-bd60-683d65903a46")
+	)
+	(wire
+		(pts
 			(xy 93.98 116.84) (xy 104.14 116.84)
 		)
 		(stroke
@@ -5148,6 +5168,16 @@
 			(type default)
 		)
 		(uuid "fcff716a-28fd-4834-b684-986a37287d9f")
+	)
+	(wire
+		(pts
+			(xy 165.1 81.28) (xy 165.1 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe1dcdfa-21cc-4bf1-a39d-3aa53337ac3f")
 	)
 	(wire
 		(pts
@@ -7907,7 +7937,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 163.83 87.63 0)
+		(at 175.26 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7918,7 +7948,7 @@
 		(fields_autoplaced yes)
 		(uuid "862f282d-f70c-45b4-9fd4-522f822afe4e")
 		(property "Reference" "C9"
-			(at 166.37 85.8138 0)
+			(at 177.8 85.8138 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7929,7 +7959,7 @@
 			)
 		)
 		(property "Value" "4u7_16V"
-			(at 166.37 88.3538 0)
+			(at 177.8 88.3538 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7940,7 +7970,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 87.63 0)
+			(at 175.26 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7951,7 +7981,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 87.63 0)
+			(at 175.26 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7962,7 +7992,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
-			(at 163.83 87.63 0)
+			(at 175.26 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8977,7 +9007,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 180.34 87.63 0)
+		(at 165.1 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8988,7 +9018,7 @@
 		(fields_autoplaced yes)
 		(uuid "c91e1468-4d1f-4a1b-bab7-93b75b2d9ebd")
 		(property "Reference" "C10"
-			(at 182.88 86.3599 0)
+			(at 167.64 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8999,7 +9029,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 182.88 88.8999 0)
+			(at 167.64 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9010,7 +9040,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 180.34 87.63 0)
+			(at 165.1 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9021,7 +9051,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 87.63 0)
+			(at 165.1 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9032,7 +9062,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 180.34 97.79 0)
+			(at 165.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
