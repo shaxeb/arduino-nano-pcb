@@ -2511,7 +2511,7 @@
 		)
 		(uuid "8250a64a-c0f4-4da8-a56f-8589e97606ac")
 	)
-	(label "D3"
+	(label "D6"
 		(at 119.38 129.54 0)
 		(effects
 			(font
@@ -2521,7 +2521,7 @@
 		)
 		(uuid "8b0a9f63-3445-4074-aa3d-71179994df74")
 	)
-	(label "D3"
+	(label "D5"
 		(at 119.38 127 0)
 		(effects
 			(font
