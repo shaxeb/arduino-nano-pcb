@@ -4420,6 +4420,16 @@
 	)
 	(wire
 		(pts
+			(xy 255.27 48.26) (xy 265.43 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e87afae-c051-46e5-90ba-b68302126fac")
+	)
+	(wire
+		(pts
 			(xy 180.34 66.04) (xy 182.88 66.04)
 		)
 		(stroke
@@ -4430,7 +4440,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 50.8) (xy 278.13 50.8)
+			(xy 273.05 50.8) (xy 280.67 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4890,6 +4900,16 @@
 	)
 	(wire
 		(pts
+			(xy 255.27 45.72) (xy 265.43 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5dec538-2af5-40cc-8e12-49595380a2ae")
+	)
+	(wire
+		(pts
 			(xy 81.28 97.79) (xy 97.79 97.79)
 		)
 		(stroke
@@ -4930,7 +4950,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 50.8) (xy 255.27 50.8)
+			(xy 267.97 50.8) (xy 255.27 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5078,6 +5098,16 @@
 		)
 		(uuid "fcff716a-28fd-4834-b684-986a37287d9f")
 	)
+	(label "TX"
+		(at 261.62 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "063bd69d-36bb-41ee-ad51-db91a083c90d")
+	)
 	(label "D8"
 		(at 81.28 59.69 0)
 		(effects
@@ -5149,7 +5179,7 @@
 		(uuid "4546f7fd-3fc8-48bb-8786-fdd5fe548a46")
 	)
 	(label "RESET"
-		(at 275.59 50.8 180)
+		(at 278.13 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5267,6 +5297,16 @@
 			(justify left bottom)
 		)
 		(uuid "93d215cc-26a1-4295-b53c-4b3f63fe1aef")
+	)
+	(label "TX"
+		(at 261.62 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "945200fc-7fb0-4f90-b160-31a4e7c9baaf")
 	)
 	(label "D11/MOSI"
 		(at 81.28 67.31 0)
@@ -5526,7 +5566,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 267.97 50.8 270)
+		(at 270.51 50.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5536,7 +5576,7 @@
 		(dnp no)
 		(uuid "0c1815b7-6023-4b6a-81c9-36df8cfae3bf")
 		(property "Reference" "C8"
-			(at 267.97 54.61 90)
+			(at 270.51 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5546,7 +5586,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 267.97 46.736 90)
+			(at 270.51 46.736 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5556,7 +5596,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 267.97 50.8 0)
+			(at 270.51 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5567,7 +5607,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 50.8 0)
+			(at 270.51 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5578,7 +5618,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 257.81 50.8 0)
+			(at 260.35 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
