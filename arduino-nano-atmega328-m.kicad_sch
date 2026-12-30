@@ -3929,13 +3929,13 @@
 		(uuid "2eb18e00-e19f-4acc-bd7c-7bbb854d1ef3")
 	)
 	(junction
-		(at 226.06 92.71)
+		(at 234.95 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "31158dca-bfda-4fad-b00d-0ca8ef2f490c")
 	)
 	(junction
-		(at 220.98 92.71)
+		(at 229.87 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "35957e8a-4791-4efa-87c4-abb55f359cc6")
@@ -3953,7 +3953,7 @@
 		(uuid "4dba1384-55a9-4a2d-8473-109d4cf900b4")
 	)
 	(junction
-		(at 228.6 92.71)
+		(at 237.49 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "58a3f7a0-c92f-49d5-8420-afcaf2ad2191")
@@ -4044,6 +4044,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 38.1) (xy 214.63 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c37862b-65c3-4d6f-aa29-a68b813e2f65")
+	)
+	(wire
+		(pts
 			(xy 55.88 31.75) (xy 55.88 36.83)
 		)
 		(stroke
@@ -4054,7 +4064,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 88.9) (xy 220.98 92.71)
+			(xy 229.87 88.9) (xy 229.87 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4084,7 +4094,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 92.71) (xy 226.06 92.71)
+			(xy 229.87 92.71) (xy 234.95 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4144,7 +4154,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 55.88) (xy 205.74 55.88)
+			(xy 190.5 55.88) (xy 214.63 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4174,7 +4184,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 92.71) (xy 220.98 95.25)
+			(xy 229.87 92.71) (xy 229.87 95.25)
 		)
 		(stroke
 			(width 0)
@@ -4191,6 +4201,16 @@
 			(type default)
 		)
 		(uuid "4222d29d-ae80-4816-934e-617dfc9b83c5")
+	)
+	(wire
+		(pts
+			(xy 204.47 41.91) (xy 204.47 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43ab42ba-7651-4300-94a4-211569b1aa63")
 	)
 	(wire
 		(pts
@@ -4254,7 +4274,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 88.9) (xy 231.14 92.71)
+			(xy 240.03 88.9) (xy 240.03 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4604,7 +4624,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 88.9) (xy 228.6 92.71)
+			(xy 237.49 88.9) (xy 237.49 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4724,7 +4744,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 92.71) (xy 228.6 92.71)
+			(xy 234.95 92.71) (xy 237.49 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4734,7 +4754,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 88.9) (xy 226.06 92.71)
+			(xy 234.95 88.9) (xy 234.95 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4744,7 +4764,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 53.34) (xy 205.74 53.34)
+			(xy 190.5 53.34) (xy 214.63 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4824,6 +4844,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 38.1) (xy 214.63 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d43dba2c-adc9-4bbf-83fe-53808b252710")
+	)
+	(wire
+		(pts
 			(xy 81.28 97.79) (xy 97.79 97.79)
 		)
 		(stroke
@@ -4854,7 +4884,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 92.71) (xy 231.14 92.71)
+			(xy 237.49 92.71) (xy 240.03 92.71)
 		)
 		(stroke
 			(width 0)
@@ -5420,7 +5450,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 193.04 95.25 0)
+		(at 204.47 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5431,7 +5461,7 @@
 		(fields_autoplaced yes)
 		(uuid "0b95541f-70a8-4ca8-b7db-551660f13aa6")
 		(property "Reference" "C7"
-			(at 195.58 93.9799 0)
+			(at 207.01 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5442,7 +5472,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 195.58 96.5199 0)
+			(at 207.01 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5453,7 +5483,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 95.25 0)
+			(at 204.47 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5464,7 +5494,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 95.25 0)
+			(at 204.47 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5475,7 +5505,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 193.04 105.41 0)
+			(at 204.47 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5662,7 +5692,7 @@
 	)
 	(symbol
 		(lib_id "Interface_USB:FT232RL")
-		(at 226.06 63.5 0)
+		(at 234.95 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5673,7 +5703,7 @@
 		(fields_autoplaced yes)
 		(uuid "1c7caa57-7860-462b-b247-96e02c293ccd")
 		(property "Reference" "U3"
-			(at 230.7433 36.83 0)
+			(at 239.6333 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5684,7 +5714,7 @@
 			)
 		)
 		(property "Value" "FT232RL"
-			(at 230.7433 39.37 0)
+			(at 239.6333 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5695,7 +5725,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
-			(at 254 86.36 0)
+			(at 262.89 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5706,7 +5736,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf"
-			(at 226.06 63.5 0)
+			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5717,7 +5747,7 @@
 			)
 		)
 		(property "Description" "USB to Serial Interface, SSOP-28"
-			(at 226.06 63.5 0)
+			(at 234.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8362,7 +8392,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 220.98 95.25 0)
+		(at 229.87 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8373,7 +8403,7 @@
 		(fields_autoplaced yes)
 		(uuid "da38b693-cce9-402d-8836-69dba4c8f9d0")
 		(property "Reference" "#PWR020"
-			(at 220.98 101.6 0)
+			(at 229.87 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8384,7 +8414,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 220.98 100.33 0)
+			(at 229.87 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8394,7 +8424,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 95.25 0)
+			(at 229.87 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8405,7 +8435,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 95.25 0)
+			(at 229.87 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8416,7 +8446,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 220.98 95.25 0)
+			(at 229.87 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
