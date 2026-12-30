@@ -3901,8 +3901,7 @@
 			(font
 				(face "KiCad Font")
 				(size 2.54 2.54)
-				(thickness 0.508)
-				(bold yes)
+				(thickness 0.3175)
 			)
 		)
 		(uuid "5331f464-00fb-4b21-b53b-b08b6681bac9")
