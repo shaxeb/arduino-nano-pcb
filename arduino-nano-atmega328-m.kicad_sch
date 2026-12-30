@@ -5098,7 +5098,7 @@
 		)
 		(uuid "fcff716a-28fd-4834-b684-986a37287d9f")
 	)
-	(label "TX"
+	(label "RX"
 		(at 261.62 48.26 0)
 		(effects
 			(font
