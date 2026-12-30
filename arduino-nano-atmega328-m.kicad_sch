@@ -3953,6 +3953,12 @@
 		(uuid "4dba1384-55a9-4a2d-8473-109d4cf900b4")
 	)
 	(junction
+		(at 237.49 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5643bee7-0421-4b7f-b5b7-fd8cf69f1ac8")
+	)
+	(junction
 		(at 237.49 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4081,6 +4087,16 @@
 			(type default)
 		)
 		(uuid "132ffba4-85ad-4a2e-9139-bcf856d16e5d")
+	)
+	(wire
+		(pts
+			(xy 237.49 30.48) (xy 237.49 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1723bc36-7b66-4cc3-ac88-fad753c1a359")
 	)
 	(wire
 		(pts
@@ -4651,16 +4667,6 @@
 			(type default)
 		)
 		(uuid "98d42c97-9f92-4346-96be-be23150c3a4d")
-	)
-	(wire
-		(pts
-			(xy 209.55 63.5) (xy 214.63 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99765338-57b0-4ad2-9b15-3375d5a961c9")
 	)
 	(wire
 		(pts
@@ -6659,6 +6665,84 @@
 			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 237.49 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "608cbed7-2461-4521-ad24-9b40fa05fe46")
+		(property "Reference" "#PWR022"
+			(at 237.49 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 237.49 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 237.49 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa0564cc-734e-46f9-a1c5-f9d6820c877b")
+		)
+		(instances
+			(project "arduino-nano-atmega328-m"
+				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
