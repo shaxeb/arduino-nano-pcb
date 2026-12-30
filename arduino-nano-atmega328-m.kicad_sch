@@ -5322,7 +5322,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 182.88 74.93 0)
+		(at 193.04 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5333,7 +5333,7 @@
 		(fields_autoplaced yes)
 		(uuid "0b95541f-70a8-4ca8-b7db-551660f13aa6")
 		(property "Reference" "C7"
-			(at 185.42 73.6599 0)
+			(at 195.58 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5344,7 +5344,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 185.42 76.1999 0)
+			(at 195.58 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5355,7 +5355,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 74.93 0)
+			(at 193.04 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5366,7 +5366,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 74.93 0)
+			(at 193.04 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5377,7 +5377,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 182.88 85.09 0)
+			(at 193.04 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5404,7 +5404,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 182.88 92.71 0)
+		(at 191.77 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5415,7 +5415,7 @@
 		(fields_autoplaced yes)
 		(uuid "0c1815b7-6023-4b6a-81c9-36df8cfae3bf")
 		(property "Reference" "C8"
-			(at 185.42 91.4399 0)
+			(at 194.31 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5426,7 +5426,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 185.42 93.9799 0)
+			(at 194.31 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5437,7 +5437,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 92.71 0)
+			(at 191.77 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5448,7 +5448,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 92.71 0)
+			(at 191.77 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5459,7 +5459,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 182.88 102.87 0)
+			(at 191.77 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
