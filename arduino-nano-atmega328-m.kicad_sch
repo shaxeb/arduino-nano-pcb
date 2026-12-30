@@ -5390,7 +5390,7 @@
 	)
 	(symbol
 		(lib_id "Interface_USB:FT232RL")
-		(at 238.76 55.88 0)
+		(at 226.06 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5401,7 +5401,7 @@
 		(fields_autoplaced yes)
 		(uuid "1c7caa57-7860-462b-b247-96e02c293ccd")
 		(property "Reference" "U3"
-			(at 243.4433 29.21 0)
+			(at 230.7433 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5412,7 +5412,7 @@
 			)
 		)
 		(property "Value" "FT232RL"
-			(at 243.4433 31.75 0)
+			(at 230.7433 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5423,7 +5423,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
-			(at 266.7 78.74 0)
+			(at 254 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5434,7 +5434,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf"
-			(at 238.76 55.88 0)
+			(at 226.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5445,7 +5445,7 @@
 			)
 		)
 		(property "Description" "USB to Serial Interface, SSOP-28"
-			(at 238.76 55.88 0)
+			(at 226.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5879,7 +5879,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
-		(at 201.93 52.07 0)
+		(at 194.31 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5890,7 +5890,7 @@
 		(fields_autoplaced yes)
 		(uuid "3807a662-52f8-4f87-8251-c106cb8d435d")
 		(property "Reference" "F1"
-			(at 204.47 50.7999 0)
+			(at 196.85 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5901,7 +5901,7 @@
 			)
 		)
 		(property "Value" "Polyfuse_Small"
-			(at 204.47 53.3399 0)
+			(at 196.85 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5912,7 +5912,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 57.15 0)
+			(at 195.58 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5924,7 +5924,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 52.07 0)
+			(at 194.31 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5935,7 +5935,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
-			(at 201.93 52.07 0)
+			(at 194.31 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
