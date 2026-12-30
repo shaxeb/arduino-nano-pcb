@@ -2531,6 +2531,16 @@
 		)
 		(uuid "256eb129-305f-4011-9df4-0e9de60b8c76")
 	)
+	(label "A2"
+		(at 119.38 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "27b35f86-73ea-4496-8de5-03ed8edabc50")
+	)
 	(label "D3"
 		(at 119.38 121.92 0)
 		(effects
