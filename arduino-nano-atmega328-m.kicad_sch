@@ -2711,6 +2711,16 @@
 		)
 		(uuid "e9a41f22-3578-400d-b8f8-56c81683a65d")
 	)
+	(label "XTAL2"
+		(at 120.65 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f75330b2-446f-4111-923b-6bece1c3148b")
+	)
 	(label "XTAL1"
 		(at 120.65 86.36 0)
 		(effects
