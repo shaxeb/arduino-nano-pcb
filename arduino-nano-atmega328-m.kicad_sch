@@ -2451,6 +2451,16 @@
 		)
 		(uuid "256eb129-305f-4011-9df4-0e9de60b8c76")
 	)
+	(label "D3"
+		(at 119.38 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "283000c9-7f9f-43eb-b636-f60db5b16dd5")
+	)
 	(label "D0{slash}RX"
 		(at 119.38 114.3 0)
 		(effects
@@ -2480,6 +2490,46 @@
 			(justify left bottom)
 		)
 		(uuid "562ed1f4-7040-4f6e-a5da-87c50faa5294")
+	)
+	(label "D3"
+		(at 119.38 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74778589-3c6a-4213-8229-2de96e5ce9ea")
+	)
+	(label "D3"
+		(at 119.38 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8250a64a-c0f4-4da8-a56f-8589e97606ac")
+	)
+	(label "D3"
+		(at 119.38 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8b0a9f63-3445-4074-aa3d-71179994df74")
+	)
+	(label "D3"
+		(at 119.38 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4ba3de0-a72c-4146-98f6-ea66879f8b8c")
 	)
 	(label "AREF"
 		(at 83.82 71.12 0)
@@ -2561,7 +2611,7 @@
 			(uuid "647a7441-f994-4531-81fa-66b3478e999f")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "#PWR01")
 					(unit 1)
@@ -2639,7 +2689,7 @@
 			(uuid "700cc6cb-1eda-4c78-991b-980cd7cd97ce")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "#PWR04")
 					(unit 1)
@@ -2717,7 +2767,7 @@
 			(uuid "0326512c-b0b4-4394-b157-f59767fd86dd")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "#PWR03")
 					(unit 1)
@@ -2799,7 +2849,7 @@
 			(uuid "a8eabb79-9ac1-41b4-9cd1-ef6b1296947f")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "C3")
 					(unit 1)
@@ -2877,7 +2927,7 @@
 			(uuid "3828e849-6444-4549-98dd-4174d3a895cd")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "#PWR02")
 					(unit 1)
@@ -2955,7 +3005,7 @@
 			(uuid "9165fbc6-a94c-4bd8-b560-ffdb91a0ac76")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "#PWR08")
 					(unit 1)
@@ -3037,7 +3087,7 @@
 			(uuid "3da2df9c-2371-432b-a9ea-b7f9889a6004")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "C1")
 					(unit 1)
@@ -3115,7 +3165,7 @@
 			(uuid "0cb02f5c-848e-4568-b53f-f158d0c4c466")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "#PWR07")
 					(unit 1)
@@ -3193,7 +3243,7 @@
 			(uuid "1112c581-fa29-4177-8b35-5f0954cb1116")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "#PWR06")
 					(unit 1)
@@ -3276,7 +3326,7 @@
 			(uuid "f4ce3f17-9f18-46bc-8b6d-5250d4a30223")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "Y1")
 					(unit 1)
@@ -3452,7 +3502,7 @@
 			(uuid "a1d90acd-0512-4ab7-9bc8-3306663ca0ff")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "U1")
 					(unit 1)
@@ -3534,7 +3584,7 @@
 			(uuid "ba17142b-72dc-402b-818f-3bf21d0a2b8a")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "C2")
 					(unit 1)
@@ -3614,7 +3664,7 @@
 			(uuid "7771bc7b-3c4c-4b87-9db0-ec3767135c9a")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "SW1")
 					(unit 1)
@@ -3696,7 +3746,7 @@
 			(uuid "4020c0ca-f18e-48d5-b4cc-0524546707fc")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "C4")
 					(unit 1)
@@ -3778,7 +3828,7 @@
 			(uuid "de299dcf-bf34-4091-9d5b-7d8997c8cdb4")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "R1")
 					(unit 1)
@@ -3856,7 +3906,7 @@
 			(uuid "fa0a62c9-65f8-47e2-93e9-df2131933067")
 		)
 		(instances
-			(project "arduino-atmega328"
+			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "#PWR05")
 					(unit 1)
