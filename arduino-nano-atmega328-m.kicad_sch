@@ -6167,7 +6167,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 274.32 86.36 180)
+		(at 276.86 86.36 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6177,7 +6177,7 @@
 		(dnp no)
 		(uuid "2e3c7702-0f74-41e3-983d-76c757ce6ad7")
 		(property "Reference" "R7"
-			(at 272.288 86.36 90)
+			(at 274.828 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6187,7 +6187,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 277.114 86.36 90)
+			(at 279.654 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6197,7 +6197,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 274.32 86.36 0)
+			(at 276.86 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6208,7 +6208,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 274.32 86.36 0)
+			(at 276.86 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6219,7 +6219,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 274.32 86.36 0)
+			(at 276.86 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7621,7 +7621,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED_Small")
-		(at 274.32 78.74 90)
+		(at 276.86 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7631,7 +7631,7 @@
 		(dnp no)
 		(uuid "84b4dcb4-1ce4-483c-b814-c9ee162b3dd5")
 		(property "Reference" "D5"
-			(at 277.622 80.772 90)
+			(at 280.162 80.772 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7641,7 +7641,7 @@
 			)
 		)
 		(property "Value" "Green"
-			(at 278.384 77.724 90)
+			(at 280.924 77.724 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7651,7 +7651,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 274.32 78.74 90)
+			(at 276.86 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7662,7 +7662,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 274.32 78.74 90)
+			(at 276.86 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7673,7 +7673,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode, small symbol"
-			(at 274.32 78.74 0)
+			(at 276.86 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7684,7 +7684,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 274.32 78.74 0)
+			(at 276.86 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
