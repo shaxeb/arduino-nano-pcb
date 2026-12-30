@@ -2506,6 +2506,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 73.66) (xy 158.75 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b507c7d-f6ca-4936-8236-7aa65e724d0c")
+	)
+	(wire
+		(pts
 			(xy 147.32 91.44) (xy 151.13 91.44)
 		)
 		(stroke
@@ -2513,6 +2523,16 @@
 			(type default)
 		)
 		(uuid "926054c4-c54f-40d7-afe5-1c676eb2f1b2")
+	)
+	(wire
+		(pts
+			(xy 170.18 78.74) (xy 170.18 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "941f1a66-1b2b-491b-9543-b935fa1398fb")
 	)
 	(wire
 		(pts
@@ -2743,6 +2763,16 @@
 			(type default)
 		)
 		(uuid "e806bb46-b5e6-4577-9b0a-0198bc1ffe88")
+	)
+	(wire
+		(pts
+			(xy 170.18 73.66) (xy 163.83 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eae70f27-17ca-4b3a-9d2f-4e612a2164ed")
 	)
 	(wire
 		(pts
@@ -3157,6 +3187,84 @@
 			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 170.18 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1df0143e-6ebf-4500-a28e-d784bcccebd1")
+		(property "Reference" "#PWR09"
+			(at 170.18 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 170.18 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 170.18 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28590e55-33dd-4569-bc13-f3b5e7b85d8d")
+		)
+		(instances
+			(project "arduino-nano-atmega328-m"
+				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
