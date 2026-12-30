@@ -4153,7 +4153,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Small"
+		(property "Value" "Yellow"
 			(at 161.29 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
