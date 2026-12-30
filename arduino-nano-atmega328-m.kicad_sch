@@ -4100,6 +4100,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 92.71) (xy 229.87 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17805f88-5eee-4d5a-9b21-53c70d642b0e")
+	)
+	(wire
+		(pts
 			(xy 81.28 92.71) (xy 87.63 92.71)
 		)
 		(stroke
@@ -5097,6 +5107,16 @@
 			(type default)
 		)
 		(uuid "fcff716a-28fd-4834-b684-986a37287d9f")
+	)
+	(wire
+		(pts
+			(xy 214.63 81.28) (xy 214.63 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff5b4ff4-47e9-4659-9e61-ccc07bd74dc7")
 	)
 	(label "RX"
 		(at 261.62 48.26 0)
