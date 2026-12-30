@@ -8327,6 +8327,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "cf52838f-38b6-4e12-a524-66be1dced75a")
 		(property "Reference" "#PWR021"
 			(at 204.47 55.88 0)
@@ -8340,7 +8341,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 202.184 49.53 0)
+			(at 204.47 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
