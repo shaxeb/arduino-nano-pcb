@@ -2023,6 +2023,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 104.14) (xy 125.73 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19cda6ce-6acf-4b71-96d5-01c9f8732221")
+	)
+	(wire
+		(pts
 			(xy 129.54 116.84) (xy 129.54 137.16)
 		)
 		(stroke
@@ -2220,6 +2230,16 @@
 			(type default)
 		)
 		(uuid "79be30ae-7dbd-4b4e-97bd-6faa4d4a2501")
+	)
+	(wire
+		(pts
+			(xy 119.38 106.68) (xy 125.73 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fcf3afa-9f5b-4919-8807-b475cc27f6cd")
 	)
 	(wire
 		(pts
@@ -2423,6 +2443,26 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 99.06) (xy 125.73 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfbb5a66-aeac-473b-b492-d86d84fa8480")
+	)
+	(wire
+		(pts
+			(xy 119.38 101.6) (xy 125.73 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfe5d2ad-e67f-4d74-8139-5c1f13f5d2a5")
+	)
+	(wire
+		(pts
 			(xy 119.38 132.08) (xy 124.46 132.08)
 		)
 		(stroke
@@ -2522,7 +2562,7 @@
 		(uuid "4dd3b62d-8210-42a5-9c17-8c2ee376eab1")
 	)
 	(label "RESET"
-		(at 120.65 109.22 0)
+		(at 119.38 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
