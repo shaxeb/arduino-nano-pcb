@@ -5995,7 +5995,7 @@
 				)
 			)
 		)
-		(property "Value" "Green"
+		(property "Value" "Red"
 			(at 268.224 96.774 90)
 			(show_name no)
 			(do_not_autoplace no)
