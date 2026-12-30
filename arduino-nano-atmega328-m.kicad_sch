@@ -3924,10 +3924,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fd482669-4e6f-4e16-b540-2a78a27df1f0")
 		(property "Reference" "R2"
-			(at 144.78 127 90)
+			(at 144.78 130.048 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3937,7 +3936,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 144.78 129.54 90)
+			(at 144.78 134.874 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
