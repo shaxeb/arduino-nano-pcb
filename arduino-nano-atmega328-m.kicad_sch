@@ -8178,7 +8178,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 186.69 157.48 0)
+		(at 177.8 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8186,10 +8186,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "42f7b333-440e-455f-8467-c10550f4eec4")
 		(property "Reference" "J3"
-			(at 187.325 149.86 0)
+			(at 177.8 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8199,7 +8198,7 @@
 			)
 		)
 		(property "Value" "ICSP"
-			(at 187.325 152.4 0)
+			(at 174.498 149.098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8209,7 +8208,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 186.69 157.48 0)
+			(at 177.8 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8220,7 +8219,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 157.48 0)
+			(at 177.8 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8231,7 +8230,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 186.69 157.48 0)
+			(at 177.8 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
