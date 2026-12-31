@@ -6670,6 +6670,16 @@
 		)
 		(uuid "8c344f31-3223-4983-9be4-bd51cfc9cd1d")
 	)
+	(label "D13{slash}SCK"
+		(at 156.21 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e8d874b-b886-4079-bc0d-54cc058c284b")
+	)
 	(label "A4"
 		(at 81.28 92.71 0)
 		(effects
