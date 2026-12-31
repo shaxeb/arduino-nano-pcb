@@ -4019,6 +4019,18 @@
 	)
 	(text "ATMEGA Microcontroller"
 		(exclude_from_sim no)
+		(at 172.212 20.574 0)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 2.54 2.54)
+				(thickness 0.3175)
+			)
+		)
+		(uuid "182bb5fe-7292-4823-9254-1d4c8f331f56")
+	)
+	(text "ATMEGA Microcontroller"
+		(exclude_from_sim no)
 		(at 103.124 34.036 0)
 		(effects
 			(font
