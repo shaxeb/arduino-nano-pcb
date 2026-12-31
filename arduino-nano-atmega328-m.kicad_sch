@@ -6840,6 +6840,16 @@
 		)
 		(uuid "783d010b-0b6e-4e3c-a280-895441dece45")
 	)
+	(label "D2"
+		(at 222.25 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ab9481f-497e-4fe8-8311-fbb33ab7ef08")
+	)
 	(label "D7"
 		(at 81.28 120.65 0)
 		(effects
