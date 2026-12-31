@@ -8186,7 +8186,7 @@
 		(dnp no)
 		(uuid "2ed41842-9dca-4ae1-b8a5-1eceb1b60e5c")
 		(property "Reference" "J4"
-			(at 234.696 113.03 0)
+			(at 236.728 113.284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
