@@ -6930,6 +6930,16 @@
 		)
 		(uuid "945200fc-7fb0-4f90-b160-31a4e7c9baaf")
 	)
+	(label "RESET"
+		(at 222.25 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "97a4dd00-4a8d-4512-9a40-58e719d03021")
+	)
 	(label "D11/MOSI"
 		(at 81.28 67.31 0)
 		(effects
