@@ -7000,6 +7000,16 @@
 		)
 		(uuid "bfc6fa8e-53ed-4067-a8fc-678ce8735acc")
 	)
+	(label "D3"
+		(at 222.25 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d051cece-443b-49fc-8843-1ee4d22f8a25")
+	)
 	(label "A6"
 		(at 48.26 64.77 0)
 		(effects
