@@ -4017,7 +4017,7 @@
 		)
 		(uuid "69a00ef1-46ed-493b-9565-133857e7d442")
 	)
-	(text "USB Microcontroller"
+	(text "USB INTERFACE"
 		(exclude_from_sim no)
 		(at 172.212 20.574 0)
 		(effects
