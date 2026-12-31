@@ -6780,6 +6780,16 @@
 		)
 		(uuid "4918cc40-972d-4059-aa65-623e595fc5d6")
 	)
+	(label "D10"
+		(at 222.25 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4b5fab29-e6ea-4ad2-a3ba-a7e775288fe8")
+	)
 	(label "D2"
 		(at 81.28 107.95 0)
 		(effects
@@ -7109,6 +7119,16 @@
 			(justify left bottom)
 		)
 		(uuid "f75330b2-446f-4111-923b-6bece1c3148b")
+	)
+	(label "D11/MOSI"
+		(at 222.25 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9bc038a-792d-405a-9a23-68cca91a9093")
 	)
 	(label "XTAL1"
 		(at 82.55 74.93 0)
