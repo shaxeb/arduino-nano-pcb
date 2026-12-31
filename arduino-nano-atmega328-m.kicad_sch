@@ -5536,6 +5536,16 @@
 		)
 		(uuid "4546f7fd-3fc8-48bb-8786-fdd5fe548a46")
 	)
+	(label "D_P"
+		(at 177.8 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "472bff75-72f6-4a14-881a-5d4b9eed6bb2")
+	)
 	(label "RESET"
 		(at 265.43 50.8 180)
 		(effects
@@ -5585,6 +5595,16 @@
 			(justify left bottom)
 		)
 		(uuid "6968c95a-c763-473a-92a8-372e17793d3d")
+	)
+	(label "D_P"
+		(at 177.8 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c25a539-9a97-468d-9c8d-f5f9d12d05bf")
 	)
 	(label "D4"
 		(at 81.28 113.03 0)
