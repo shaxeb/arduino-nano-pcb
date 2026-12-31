@@ -6670,6 +6670,16 @@
 		)
 		(uuid "ff5b4ff4-47e9-4659-9e61-ccc07bd74dc7")
 	)
+	(label "D13{slash}SCK"
+		(at 222.25 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "026dcb44-03e2-4b9e-a9bd-8c320a90e42d")
+	)
 	(label "RX"
 		(at 241.3 46.99 0)
 		(effects
