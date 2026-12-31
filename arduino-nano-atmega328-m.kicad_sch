@@ -8779,7 +8779,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04_Pin"
+		(property "Value" "ICSP"
 			(at 179.705 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
