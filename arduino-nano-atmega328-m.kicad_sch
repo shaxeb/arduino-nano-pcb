@@ -4978,8 +4978,8 @@
 		(uuid "69a00ef1-46ed-493b-9565-133857e7d442")
 	)
 	(rectangle
-		(start 237.49 116.84)
-		(end 251.46 154.94)
+		(start 233.68 116.84)
+		(end 247.65 154.94)
 		(stroke
 			(width 0)
 			(type default)
@@ -5292,7 +5292,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 138.43) (xy 233.68 138.43)
+			(xy 220.98 138.43) (xy 229.87 138.43)
 		)
 		(stroke
 			(width 0)
@@ -5302,7 +5302,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 151.13) (xy 233.68 151.13)
+			(xy 220.98 151.13) (xy 229.87 151.13)
 		)
 		(stroke
 			(width 0)
@@ -5372,7 +5372,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 125.73) (xy 233.68 125.73)
+			(xy 220.98 125.73) (xy 229.87 125.73)
 		)
 		(stroke
 			(width 0)
@@ -5422,7 +5422,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 135.89) (xy 233.68 135.89)
+			(xy 220.98 135.89) (xy 229.87 135.89)
 		)
 		(stroke
 			(width 0)
@@ -5462,7 +5462,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 120.65) (xy 233.68 120.65)
+			(xy 220.98 120.65) (xy 229.87 120.65)
 		)
 		(stroke
 			(width 0)
@@ -5572,7 +5572,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 130.81) (xy 233.68 130.81)
+			(xy 220.98 130.81) (xy 229.87 130.81)
 		)
 		(stroke
 			(width 0)
@@ -5612,7 +5612,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 148.59) (xy 233.68 148.59)
+			(xy 220.98 148.59) (xy 229.87 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5712,7 +5712,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 118.11) (xy 233.68 118.11)
+			(xy 220.98 118.11) (xy 229.87 118.11)
 		)
 		(stroke
 			(width 0)
@@ -5982,7 +5982,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 133.35) (xy 233.68 133.35)
+			(xy 220.98 133.35) (xy 229.87 133.35)
 		)
 		(stroke
 			(width 0)
@@ -6082,7 +6082,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 146.05) (xy 233.68 146.05)
+			(xy 220.98 146.05) (xy 229.87 146.05)
 		)
 		(stroke
 			(width 0)
@@ -6142,7 +6142,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 153.67) (xy 233.68 153.67)
+			(xy 220.98 153.67) (xy 229.87 153.67)
 		)
 		(stroke
 			(width 0)
@@ -6392,7 +6392,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 140.97) (xy 233.68 140.97)
+			(xy 220.98 140.97) (xy 229.87 140.97)
 		)
 		(stroke
 			(width 0)
@@ -6452,7 +6452,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 128.27) (xy 233.68 128.27)
+			(xy 220.98 128.27) (xy 229.87 128.27)
 		)
 		(stroke
 			(width 0)
@@ -6512,7 +6512,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 143.51) (xy 233.68 143.51)
+			(xy 220.98 143.51) (xy 229.87 143.51)
 		)
 		(stroke
 			(width 0)
@@ -6572,7 +6572,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 123.19) (xy 233.68 123.19)
+			(xy 220.98 123.19) (xy 229.87 123.19)
 		)
 		(stroke
 			(width 0)
@@ -6760,7 +6760,7 @@
 		)
 		(uuid "472bff75-72f6-4a14-881a-5d4b9eed6bb2")
 	)
-	(label "D9"
+	(label "D2"
 		(at 222.2678 140.97 0)
 		(effects
 			(font
@@ -6779,16 +6779,6 @@
 			(justify right bottom)
 		)
 		(uuid "4918cc40-972d-4059-aa65-623e595fc5d6")
-	)
-	(label "D10"
-		(at 222.25 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4b5fab29-e6ea-4ad2-a3ba-a7e775288fe8")
 	)
 	(label "D2"
 		(at 81.28 107.95 0)
@@ -6810,7 +6800,7 @@
 		)
 		(uuid "562ed1f4-7040-4f6e-a5da-87c50faa5294")
 	)
-	(label "D7"
+	(label "D2"
 		(at 222.2361 135.89 0)
 		(effects
 			(font
@@ -6930,7 +6920,7 @@
 		)
 		(uuid "8c344f31-3223-4983-9be4-bd51cfc9cd1d")
 	)
-	(label "D4"
+	(label "D2"
 		(at 222.3628 130.81 0)
 		(effects
 			(font
@@ -7020,7 +7010,7 @@
 		)
 		(uuid "b4df971c-c925-4581-93fc-05227874323e")
 	)
-	(label "D3"
+	(label "D3\\"
 		(at 222.25 128.27 0)
 		(effects
 			(font
@@ -7050,7 +7040,7 @@
 		)
 		(uuid "bfc6fa8e-53ed-4067-a8fc-678ce8735acc")
 	)
-	(label "D8"
+	(label "D2"
 		(at 222.25 138.43 0)
 		(effects
 			(font
@@ -7080,7 +7070,7 @@
 		)
 		(uuid "e4ba3de0-a72c-4146-98f6-ea66879f8b8c")
 	)
-	(label "D6"
+	(label "D2"
 		(at 222.3945 133.35 0)
 		(effects
 			(font
@@ -7110,26 +7100,6 @@
 		)
 		(uuid "e9a41f22-3578-400d-b8f8-56c81683a65d")
 	)
-	(label "D12/MISO"
-		(at 222.25 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e9e80637-ba94-458a-bce1-44d91681c66e")
-	)
-	(label "D13{slash}SCK"
-		(at 222.25 151.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f0b44453-b07e-4a46-aa3e-e5350dadceed")
-	)
 	(label "XTAL2"
 		(at 82.55 80.01 0)
 		(effects
@@ -7139,16 +7109,6 @@
 			(justify left bottom)
 		)
 		(uuid "f75330b2-446f-4111-923b-6bece1c3148b")
-	)
-	(label "D11/MOSI"
-		(at 222.25 146.05 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f9bc038a-792d-405a-9a23-68cca91a9093")
 	)
 	(label "XTAL1"
 		(at 82.55 74.93 0)
@@ -7996,7 +7956,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x15_Pin")
-		(at 250.19 135.89 0)
+		(at 246.38 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8007,7 +7967,7 @@
 		(fields_autoplaced yes)
 		(uuid "2aa00e62-f5f3-43ce-a843-4ad14bbbedff")
 		(property "Reference" "J2"
-			(at 250.825 113.03 0)
+			(at 247.015 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8017,7 +7977,7 @@
 			)
 		)
 		(property "Value" "Conn_01x15_Pin"
-			(at 250.825 115.57 0)
+			(at 247.015 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8028,7 +7988,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical"
-			(at 250.19 135.89 0)
+			(at 246.38 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8039,7 +7999,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 135.89 0)
+			(at 246.38 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8050,7 +8010,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x15, script generated"
-			(at 250.19 135.89 0)
+			(at 246.38 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8195,7 +8155,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x15_Pin")
-		(at 238.76 135.89 0)
+		(at 234.95 135.89 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8206,7 +8166,7 @@
 		(dnp no)
 		(uuid "2ed41842-9dca-4ae1-b8a5-1eceb1b60e5c")
 		(property "Reference" "J4"
-			(at 236.728 113.284 0)
+			(at 230.886 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8217,7 +8177,7 @@
 			)
 		)
 		(property "Value" "Conn_01x15_Pin"
-			(at 238.125 115.57 0)
+			(at 234.315 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8228,7 +8188,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical"
-			(at 238.76 135.89 0)
+			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8239,7 +8199,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 135.89 0)
+			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8250,7 +8210,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x15, script generated"
-			(at 238.76 135.89 0)
+			(at 234.95 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
