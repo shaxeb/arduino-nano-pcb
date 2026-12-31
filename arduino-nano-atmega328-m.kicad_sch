@@ -9693,7 +9693,7 @@
 		(dnp no)
 		(uuid "85e72f36-680b-4bea-b195-845f8415c0ed")
 		(property "Reference" "J5"
-			(at 170.434 138.684 0)
+			(at 170.434 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
