@@ -7723,6 +7723,127 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x15_Pin")
+		(at 195.58 134.62 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2ed41842-9dca-4ae1-b8a5-1eceb1b60e5c")
+		(property "Reference" "J4"
+			(at 196.85 134.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_01x15_Pin"
+			(at 194.945 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical"
+			(at 195.58 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x15, script generated"
+			(at 195.58 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "37cf4e0b-5a7d-4bd8-a54e-942e77e9dda8")
+		)
+		(pin "1"
+			(uuid "a664d00d-ed40-444d-9134-551b2e8157b1")
+		)
+		(pin "13"
+			(uuid "6e1c3c5a-c2b2-47e7-a727-d0720fb376a3")
+		)
+		(pin "4"
+			(uuid "9bc10f2f-8a01-456e-adab-faebb4a283b4")
+		)
+		(pin "6"
+			(uuid "888bca71-c6e9-4266-9e9a-cc4206a8cee1")
+		)
+		(pin "10"
+			(uuid "62cea5cf-5346-40c3-8c11-e9ce4f7389b7")
+		)
+		(pin "5"
+			(uuid "bb267b5f-324b-451b-9326-73d6073ccf34")
+		)
+		(pin "12"
+			(uuid "a4844b24-5f4d-43b0-bf9e-7dc94e6ceeae")
+		)
+		(pin "15"
+			(uuid "eacd991f-1f81-4c01-906c-c7f2e38e90a9")
+		)
+		(pin "3"
+			(uuid "91d29f89-6463-4107-96ea-d179f8ba1916")
+		)
+		(pin "9"
+			(uuid "25b72956-637e-4fc2-a66d-a397aef493d3")
+		)
+		(pin "7"
+			(uuid "2b06a925-cc77-43a0-960e-196171cb2ee9")
+		)
+		(pin "8"
+			(uuid "d3995d61-eebb-4cd2-8667-be6ae4ba111f")
+		)
+		(pin "11"
+			(uuid "14086452-c97a-40a5-a8a9-8bf9a0069ffa")
+		)
+		(pin "14"
+			(uuid "5ef294e2-dc3d-43c0-8263-b77cde941a7f")
+		)
+		(instances
+			(project "arduino-nano-atmega328-m"
+				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 26.67 179.07 0)
 		(unit 1)
