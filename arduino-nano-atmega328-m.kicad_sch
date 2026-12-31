@@ -5018,6 +5018,18 @@
 		)
 		(uuid "8f93b5cb-1719-4b02-a1e4-a87f2e727e3e")
 	)
+	(rectangle
+		(start 171.45 142.24)
+		(end 180.34 152.4)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cc188699-e119-4ba7-8a19-77b1db4bacdb")
+	)
 	(text "USB INTERFACE"
 		(exclude_from_sim no)
 		(at 172.212 20.574 0)
