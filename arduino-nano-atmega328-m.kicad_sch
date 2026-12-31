@@ -6750,7 +6750,7 @@
 		)
 		(uuid "283000c9-7f9f-43eb-b636-f60db5b16dd5")
 	)
-	(label "D2"
+	(label "D10"
 		(at 222.3084 148.59 0)
 		(effects
 			(font
