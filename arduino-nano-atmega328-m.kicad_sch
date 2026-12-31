@@ -9679,10 +9679,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "85e72f36-680b-4bea-b195-845f8415c0ed")
 		(property "Reference" "J5"
-			(at 172.72 143.5099 0)
+			(at 170.434 138.684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11627,10 +11626,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f904f44a-bcf6-4462-a818-f82e15451c2a")
 		(property "Reference" "J3"
-			(at 178.435 135.89 0)
+			(at 177.546 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
