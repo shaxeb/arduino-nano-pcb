@@ -6890,7 +6890,7 @@
 		)
 		(uuid "878f92b8-a89a-492b-94b8-4783abd1efcf")
 	)
-	(label "D3"
+	(label "D8"
 		(at 222.25 140.97 0)
 		(effects
 			(font
@@ -6980,7 +6980,7 @@
 		)
 		(uuid "945200fc-7fb0-4f90-b160-31a4e7c9baaf")
 	)
-	(label "D3"
+	(label "D7"
 		(at 222.25 138.43 0)
 		(effects
 			(font
