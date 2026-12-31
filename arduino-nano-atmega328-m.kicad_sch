@@ -6890,6 +6890,16 @@
 		)
 		(uuid "878f92b8-a89a-492b-94b8-4783abd1efcf")
 	)
+	(label "D3"
+		(at 222.25 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89b75ab2-7906-46e2-9819-add08ce87c31")
+	)
 	(label "D13{slash}SCK"
 		(at 81.28 72.39 0)
 		(effects
@@ -6939,6 +6949,16 @@
 			(justify left bottom)
 		)
 		(uuid "919a96ec-0210-456b-a6b6-4a185abde07f")
+	)
+	(label "D3"
+		(at 222.25 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9276a022-9907-4e1d-87a5-848a19c27126")
 	)
 	(label "A0"
 		(at 81.28 82.55 0)
@@ -7099,6 +7119,16 @@
 			(justify left bottom)
 		)
 		(uuid "f75330b2-446f-4111-923b-6bece1c3148b")
+	)
+	(label "D3"
+		(at 222.25 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9714a33-9ba6-49c6-95bf-c0a6a2a662fc")
 	)
 	(label "XTAL1"
 		(at 82.55 74.93 0)
