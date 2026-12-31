@@ -4930,6 +4930,18 @@
 		)
 	)
 	(rectangle
+		(start 170.18 139.7)
+		(end 179.07 147.32)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "162ed0d1-9fbb-4d38-9173-acea00760de3")
+	)
+	(rectangle
 		(start 140.97 12.7)
 		(end 284.48 104.14)
 		(stroke
