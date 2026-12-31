@@ -6690,7 +6690,7 @@
 		)
 		(uuid "063bd69d-36bb-41ee-ad51-db91a083c90d")
 	)
-	(label "D5"
+	(label "D4"
 		(at 222.25 133.35 0)
 		(effects
 			(font
@@ -7130,7 +7130,7 @@
 		)
 		(uuid "e9a41f22-3578-400d-b8f8-56c81683a65d")
 	)
-	(label "D6"
+	(label "D5"
 		(at 222.25 135.89 0)
 		(effects
 			(font
