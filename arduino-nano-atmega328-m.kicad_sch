@@ -6620,16 +6620,6 @@
 		)
 		(uuid "6c25a539-9a97-468d-9c8d-f5f9d12d05bf")
 	)
-	(label "ICSP"
-		(at 184.15 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6eab5afc-5992-438c-bf66-bccb6771b840")
-	)
 	(label "D4"
 		(at 81.28 113.03 0)
 		(effects
@@ -8198,7 +8188,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42f7b333-440e-455f-8467-c10550f4eec4")
-		(property "Reference" "J6"
+		(property "Reference" "J3"
 			(at 187.325 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8263,7 +8253,7 @@
 		(instances
 			(project "arduino-nano-atmega328-m"
 				(path "/50556de8-f64a-4c3b-b435-8e69a079a375"
-					(reference "J6")
+					(reference "J3")
 					(unit 1)
 				)
 			)
