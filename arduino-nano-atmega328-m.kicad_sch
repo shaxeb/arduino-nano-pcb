@@ -7120,7 +7120,7 @@
 		)
 		(uuid "f75330b2-446f-4111-923b-6bece1c3148b")
 	)
-	(label "D3"
+	(label "D10"
 		(at 222.25 146.05 0)
 		(effects
 			(font
