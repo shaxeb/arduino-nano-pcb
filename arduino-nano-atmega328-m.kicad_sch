@@ -6910,6 +6910,16 @@
 		)
 		(uuid "256eb129-305f-4011-9df4-0e9de60b8c76")
 	)
+	(label "RESET"
+		(at 267.97 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2603d7e8-2f9d-4586-8180-4ff4487e1aa1")
+	)
 	(label "A2"
 		(at 81.28 87.63 0)
 		(effects
