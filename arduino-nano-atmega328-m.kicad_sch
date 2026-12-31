@@ -6960,6 +6960,16 @@
 		)
 		(uuid "b4df971c-c925-4581-93fc-05227874323e")
 	)
+	(label "D1{slash}TX"
+		(at 222.25 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bcce560d-4ad1-4e17-8b6e-98f2495427ea")
+	)
 	(label "D11/MOSI"
 		(at 184.15 143.51 0)
 		(effects
