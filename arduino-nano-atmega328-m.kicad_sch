@@ -11542,10 +11542,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f904f44a-bcf6-4462-a818-f82e15451c2a")
 		(property "Reference" "J3"
-			(at 178.435 135.89 0)
+			(at 180.34 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11556,6 +11555,7 @@
 		)
 		(property "Value" "Conn_01x03_Pin"
 			(at 178.435 138.43 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
