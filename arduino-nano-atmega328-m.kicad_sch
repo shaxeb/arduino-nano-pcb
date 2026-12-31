@@ -6830,6 +6830,16 @@
 		)
 		(uuid "74778589-3c6a-4213-8229-2de96e5ce9ea")
 	)
+	(label "D0{slash}RX"
+		(at 222.25 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "783d010b-0b6e-4e3c-a280-895441dece45")
+	)
 	(label "D7"
 		(at 81.28 120.65 0)
 		(effects
