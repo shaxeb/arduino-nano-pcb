@@ -7010,7 +7010,7 @@
 		)
 		(uuid "b4df971c-c925-4581-93fc-05227874323e")
 	)
-	(label "D2"
+	(label "D3"
 		(at 222.25 128.27 0)
 		(effects
 			(font
