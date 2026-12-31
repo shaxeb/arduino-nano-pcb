@@ -6640,6 +6640,16 @@
 		)
 		(uuid "8250a64a-c0f4-4da8-a56f-8589e97606ac")
 	)
+	(label "RESET"
+		(at 156.21 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "878f92b8-a89a-492b-94b8-4783abd1efcf")
+	)
 	(label "D13{slash}SCK"
 		(at 81.28 72.39 0)
 		(effects
