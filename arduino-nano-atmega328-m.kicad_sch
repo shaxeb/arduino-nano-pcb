@@ -7547,6 +7547,7 @@
 		)
 		(property "Value" "Conn_01x15_Pin"
 			(at 211.455 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
