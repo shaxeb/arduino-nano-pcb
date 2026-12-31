@@ -6680,6 +6680,16 @@
 		)
 		(uuid "063bd69d-36bb-41ee-ad51-db91a083c90d")
 	)
+	(label "D3"
+		(at 222.25 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "08b2eaa0-86b2-4ab9-80aa-05517502f0f1")
+	)
 	(label "D8"
 		(at 81.28 59.69 0)
 		(effects
@@ -6789,6 +6799,16 @@
 			(justify left bottom)
 		)
 		(uuid "562ed1f4-7040-4f6e-a5da-87c50faa5294")
+	)
+	(label "D3"
+		(at 222.25 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5be30ff2-5b7c-4d88-81f9-0a95d3ede173")
 	)
 	(label "A5"
 		(at 81.28 95.25 0)
@@ -6940,6 +6960,16 @@
 		)
 		(uuid "945200fc-7fb0-4f90-b160-31a4e7c9baaf")
 	)
+	(label "D3"
+		(at 222.25 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "952a07ca-3469-4197-8464-198dd68eabd6")
+	)
 	(label "RESET"
 		(at 222.25 123.19 0)
 		(effects
@@ -7049,6 +7079,16 @@
 			(justify left bottom)
 		)
 		(uuid "e9a41f22-3578-400d-b8f8-56c81683a65d")
+	)
+	(label "D3"
+		(at 222.25 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f6d5a588-116a-4d33-95b7-b818d2565edb")
 	)
 	(label "XTAL2"
 		(at 82.55 80.01 0)
