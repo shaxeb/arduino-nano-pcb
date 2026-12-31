@@ -8902,7 +8902,7 @@
 		(dnp no)
 		(uuid "617dc63f-86c6-462e-9d41-09629fea2aa2")
 		(property "Reference" "J3"
-			(at 179.705 138.43 0)
+			(at 180.848 138.684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
