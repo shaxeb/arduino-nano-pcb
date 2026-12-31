@@ -8900,7 +8900,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "617dc63f-86c6-462e-9d41-09629fea2aa2")
 		(property "Reference" "J3"
 			(at 179.705 138.43 0)
@@ -8913,7 +8912,7 @@
 			)
 		)
 		(property "Value" "ICSP"
-			(at 179.705 140.97 0)
+			(at 175.26 137.922 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10707,7 +10706,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 166.37 146.05 180)
+		(at 172.72 148.59 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10715,10 +10714,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c37f0b96-aac2-4322-a1a7-f668894be79a")
 		(property "Reference" "J5"
-			(at 167.64 143.5099 0)
+			(at 168.656 138.938 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10729,7 +10727,8 @@
 			)
 		)
 		(property "Value" "ICSP"
-			(at 167.64 146.0499 0)
+			(at 173.99 148.5899 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10740,7 +10739,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 166.37 146.05 0)
+			(at 172.72 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10751,7 +10750,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 146.05 0)
+			(at 172.72 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10762,7 +10761,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 166.37 146.05 0)
+			(at 172.72 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
