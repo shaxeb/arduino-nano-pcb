@@ -3994,6 +3994,18 @@
 		)
 	)
 	(rectangle
+		(start 140.97 12.7)
+		(end 284.48 104.14)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "635e7ce2-1463-4a5c-b066-9190ae7cea9f")
+	)
+	(rectangle
 		(start 12.7 12.7)
 		(end 140.97 138.43)
 		(stroke
