@@ -6800,7 +6800,7 @@
 		)
 		(uuid "562ed1f4-7040-4f6e-a5da-87c50faa5294")
 	)
-	(label "D2"
+	(label "D7"
 		(at 222.2361 135.89 0)
 		(effects
 			(font
@@ -7070,7 +7070,7 @@
 		)
 		(uuid "e4ba3de0-a72c-4146-98f6-ea66879f8b8c")
 	)
-	(label "D2"
+	(label "D6"
 		(at 222.3945 133.35 0)
 		(effects
 			(font
