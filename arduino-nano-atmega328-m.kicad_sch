@@ -7080,7 +7080,7 @@
 		)
 		(uuid "deaaf86e-1f11-40d8-a300-02578f5d4394")
 	)
-	(label "D11/MOSI"
+	(label "D12{slash}MISO"
 		(at 222.25 151.13 0)
 		(effects
 			(font
