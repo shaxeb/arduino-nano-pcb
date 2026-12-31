@@ -6810,6 +6810,16 @@
 		)
 		(uuid "5be30ff2-5b7c-4d88-81f9-0a95d3ede173")
 	)
+	(label "D11/MOSI"
+		(at 222.25 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5de8f276-35ed-42d4-88bb-82f09c5614dd")
+	)
 	(label "A5"
 		(at 81.28 95.25 0)
 		(effects
@@ -7069,6 +7079,16 @@
 			(justify left bottom)
 		)
 		(uuid "deaaf86e-1f11-40d8-a300-02578f5d4394")
+	)
+	(label "D11/MOSI"
+		(at 222.25 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4329288-1da5-4b09-9455-d3fa1093fa89")
 	)
 	(label "D5"
 		(at 81.28 115.57 0)
