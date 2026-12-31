@@ -7110,6 +7110,26 @@
 		)
 		(uuid "e9a41f22-3578-400d-b8f8-56c81683a65d")
 	)
+	(label "D12/MISO"
+		(at 222.25 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9e80637-ba94-458a-bce1-44d91681c66e")
+	)
+	(label "D13{slash}SCK"
+		(at 222.25 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0b44453-b07e-4a46-aa3e-e5350dadceed")
+	)
 	(label "XTAL2"
 		(at 82.55 80.01 0)
 		(effects
