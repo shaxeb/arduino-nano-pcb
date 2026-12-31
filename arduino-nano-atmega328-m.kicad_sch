@@ -7905,7 +7905,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x15_Pin")
-		(at 234.95 135.89 180)
+		(at 234.95 135.89 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7915,7 +7916,7 @@
 		(dnp no)
 		(uuid "2ed41842-9dca-4ae1-b8a5-1eceb1b60e5c")
 		(property "Reference" "J4"
-			(at 230.886 113.538 0)
+			(at 230.886 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7926,7 +7927,7 @@
 			)
 		)
 		(property "Value" "Conn_01x15_Pin"
-			(at 234.315 156.21 0)
+			(at 234.315 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
